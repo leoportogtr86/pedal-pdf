@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.log
+*.tsbuildinfo
+playwright-report/
+test-results/
+.env*
+.DS_Store
+public/pdf-assets/
+.cache/
+
+# Raw hardware captures may contain device identity and personal presets
+/docs/hardware/captures/
+/local/
